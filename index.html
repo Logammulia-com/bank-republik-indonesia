@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Status Pencairan Dana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="mobile-container">
+
+  <header class="topbar">
+    <div class="logo">FINANCE SYSTEM</div>
+    <div class="secure">🔒 Secure Connection (SSL Encrypted)</div>
+  </header>
+
+  <div class="card verified">
+    ✅ Data Terverifikasi Sistem
+  </div>
+
+  <div class="card">
+    <div class="ref" id="refNumber"></div>
+    <div class="ref" id="currentDate"></div>
+  </div>
+
+  <div class="card">
+    <h3>Status Pencairan</h3>
+    <div class="status pending">MENUNGGU PROSES ADMINISTRASI</div>
+  </div>
+
+  <div class="card">
+    <h4>Informasi Nasabah</h4>
+    <div class="row">
+      <span>Nama</span>
+      <strong>Agus Sutrisno</strong>
+    </div>
+    <div class="row">
+      <span>Total Dana</span>
+      <strong class="amount">Rp 82.000.000</strong>
+    </div>
+  </div>
+
+  <div class="card highlight">
+    <h4>Biaya Administrasi</h4>
+    <p>Sesuai ketentuan sistem, diperlukan biaya pemrosesan sebesar:</p>
+    <div class="fee">Rp 1.250.000</div>
+    <div class="cs-info">
+      Untuk informasi nomor rekening pembayaran administrasi, 
+      silakan hubungi Customer Service resmi.
+    </div>
+  </div>
+
+  <div class="card info-box">
+    <strong>Pusat Bantuan Resmi</strong>
+    <p>Email: support@banking.com</p>
+    <p>Jam Operasional: 09.00 - 17.00 WIB</p>
+  </div>
+
+  <footer>
+    <p>© 2026 Finance System</p>
+    <p class="small">Halaman ini merupakan simulasi pembelajaran UI/UX.</p>
+  </footer>
+
+</div>
+
+<script>
+  // Generate Nomor Referensi
+  const randomRef = "TRX-" + Math.floor(100000000 + Math.random() * 900000000);
+  document.getElementById("refNumber").innerText = "No. Referensi: " + randomRef;
+
+  // Tanggal Otomatis
+  const now = new Date();
+  const options = { 
+    day: '2-digit', 
+    month: 'long', 
+    year: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit'
+  };
+  document.getElementById("currentDate").innerText = 
+    "Tanggal: " + now.toLocaleDateString('id-ID', options) + " WIB";
+</script>
+
+</body>
+</html>

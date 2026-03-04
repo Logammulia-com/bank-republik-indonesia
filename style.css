@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #eef2f7;
+  display: flex;
+  justify-content: center;
+}
+
+.mobile-container {
+  width: 100%;
+  max-width: 420px;
+  min-height: 100vh;
+  padding: 15px;
+}
+
+.topbar {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.secure {
+  font-size: 11px;
+  opacity: 0.9;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+  font-size: 14px;
+}
+
+.verified {
+  background: #e6f9f0;
+  color: #0f9d58;
+  font-weight: bold;
+  text-align: center;
+}
+
+.ref {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 3px;
+}
+
+.status {
+  margin-top: 8px;
+  padding: 8px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.pending {
+  background: #fff4e5;
+  color: #d97706;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+}
+
+.amount {
+  color: #111827;
+  font-weight: bold;
+}
+
+.highlight {
+  border-left: 4px solid #2563eb;
+}
+
+.fee {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 8px;
+  color: #1e3a8a;
+}
+
+.cs-info {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #555;
+}
+
+.info-box {
+  background: #f1f5f9;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  font-size: 11px;
+  color: #888;
+  margin-top: 20px;
+}
+
+.small {
+  font-size: 10px;
+}
